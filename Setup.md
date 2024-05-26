@@ -9,6 +9,8 @@
 
 ![image](https://github.com/champred/pokeemerald/assets/46391895/aa0e9cb2-4f5d-4878-8381-ebf79794c564)
 
+_Note: the extension will try to automatically set the correct randomizer for you when it is enabled in the next step. If it fails that means you did not extract it properly._
+
 6. Configure the "Extensions" page in your tracker by clicking "Install New" and enabling the extension by marking the box here:
 
 ![image](https://github.com/champred/pokeemerald/assets/46391895/fd26bc2b-d2e0-4acc-987d-683eadb37fc5)
