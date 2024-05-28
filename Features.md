@@ -9,7 +9,7 @@
 * Faster Pokemon Center healing
 * Daisy's massage after getting town map maxes friendship
 * Some hidden items sparkle (Mt. Moon, Underground Path, Cycling Road, Routes 20/21)
-* Vermillion Gym trash cans less random (first one is top left)
+* Vermillion Gym trashcans are less random (first one is top left)
 
 # Existing Move Changes
 
@@ -26,8 +26,7 @@
 * U-turn/Volt Switch only allow the opponent to switch out, when used by the player it will fail unless it is impossible to switch (like having an empty party)
 * Head Smash deals 25% recoil damage twice (50% total)
 * Fusion moves do not power each other up
-* Sound moves table includes Bug Buzz/Chatter/Relic Song/Snarl
-* Copycat ignores banned moves
+* Sound moves include Bug Buzz/Chatter/Relic Song/Snarl
 * Miracle Eye allows Psychic moves to hit Dark types
 
 # Excluded Moves
