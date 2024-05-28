@@ -9,6 +9,7 @@
 * Faster Pokemon Center healing
 * Daisy's massage after getting town map maxes friendship
 * Some hidden items sparkle (Mt. Moon, Underground Path, Cycling Road, Routes 20/21)
+* Vermillion Gym trash cans less random (first one is top left)
 
 # Existing Move Changes
 
