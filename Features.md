@@ -23,7 +23,7 @@
 
 * 100 Gen IV moves and 46 Gen V moves (500 total moves)
 * Pluck/Bug Bite destroy the berry instead of consuming it
-* U-turn/Volt Switch only allow the opponent to switch out, when used by the player it will fail unless it is impossible to switch (like having an empty party)
+* U-turn/Volt Switch when used by the player in set mode will fail unless it is impossible to switch (like having an empty party)
 * Head Smash deals 25% recoil damage twice (50% total)
 * Fusion moves do not power each other up
 * Sound moves include Bug Buzz/Chatter/Relic Song/Snarl
