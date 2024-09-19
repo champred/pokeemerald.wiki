@@ -1,5 +1,20 @@
 # Quality of Life
 
+## Emerald
+
+* Shorter Birch speech
+* Faster mom sequence
+* Skip visiting rival's house
+* No catching tutorial
+* Instant healing
+* Various healer NPCs (Petalburg Woods, Route 119, and Route 121)
+* No random Pokenav calls
+* Get both bikes at once
+* Move at the same speed as surfing while underwater
+* Gaining friendship is much easier (in lieu of dedicated NPC)
+
+## FireRed
+
 * Shorter Oak speech
 * Mom warps to lab
 * Removed tutorials
