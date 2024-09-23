@@ -2,9 +2,11 @@
 
 [FireRed Release](https://github.com/champred/pokeemerald/releases/tag/fr-me-v2)
 
-Emerald Release: TBD
+[Emerald Release](https://github.com/champred/pokeemerald/releases/tag/em-me-v1)
 
 This is a ROM hack focused on maintaining the feel of the original Generation III games, while adding more variety to the moves that can be used in battle. This is meant to be played with the [ironMON](http://ironmon.gg) challenge using the [tracker](https://github.com/besteon/Ironmon-Tracker) extension, but it is not a requirement.
+
+**It is not compatible with any other hacks or patches!**
 
 * [Installation](setup)
 * [Features](features)
