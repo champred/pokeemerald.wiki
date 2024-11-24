@@ -1,3 +1,5 @@
+**Changes that are specific to the Move/Ability Expansion are denoted with (MAX).**
+
 # Quality of Life
 
 ## Emerald
@@ -26,25 +28,24 @@
 * Some hidden items sparkle (Mt. Moon, Underground Path, Cycling Road, Routes 20/21)
 * Vermillion Gym trashcans are less random (first one is top left)
 
-# Existing Move Changes
+# Move Changes
+
+## Existing Moves
 
 * Physical/Special category split retroactively applied
 * Counter/Mirror Coat no longer type-based
 * Acid lowers Sp.Def
 * Crunch lowers Def
 * Volt Tackle may paralyze
+* **(MAX)** Updated many power/accuracy/PP values to match the current generation
 
-# New Moves
+## Move Limitations
 
-* 100 Gen IV moves and 46 Gen V moves (500 total moves)
-* Pluck/Bug Bite destroy the berry instead of consuming it
 * U-turn/Volt Switch when used by the player in set mode will fail unless it is impossible to switch (like having an empty party)
 * Head Smash deals 25% recoil damage twice (50% total)
 * Fusion moves do not power each other up
-* Sound moves include Bug Buzz/Chatter/Relic Song/Snarl
-* Miracle Eye allows Psychic moves to hit Dark types
 
-# Excluded Moves
+### Excluded Moves
 
 * Type-changing moves (Reflect Type/Soak)
 * Item-based moves (Fling/Natural Gift)
@@ -61,6 +62,80 @@
 * Pledge moves
 * Overpowered moves (i.e. V-create)
 * Weight-based moves (Autotomize/Heavy Slam)
+
+# (MAX) Battle Mechanics
+
+* Rock types receive a 50% Sp.Def boost during sandstorm
+* Electric types are immune to paralysis
+* Grass types are immune to powder/spore moves
+* Certain vanilla bugs have been fixed
+
+# (MAX) Ability Changes
+
+## Existing Abilities
+
+* TBD
+
+## Ability Limitations
+
+* TBD
+
+### Excluded Abilities
+
+* TBD
+
+# (MAX) Complete Ability List
+
+```
+Tangled Feet
+Motor Drive
+Rivalry
+Steadfast
+Snow Cloak
+Heatproof
+Simple
+Dry Skin
+Iron Fist
+Adaptability
+Skill Link
+Hydration
+Solar Power
+Quick Feet
+Sniper
+No Guard
+Technician
+Leaf Guard
+Super Luck
+Unaware
+Tinted Lens
+Filter
+Scrappy
+Ice Body
+Snow Warning
+Reckless
+Flower Gift
+Contrary
+Defiant
+Weak Armor
+Multiscale
+Toxic Boost
+Flare Boost
+Moody
+Overcoat
+Big Pecks
+Sand Rush
+Wonder Skin
+Analytic
+Infiltrator
+Justified
+Rattled
+Sap Sipper
+Prankster
+Sand Force
+Victory Star
+Download
+Storm Drain
+```
 
 # Complete Moves List
 
@@ -160,11 +235,11 @@ Dark Void
 Seed Flare
 Ominous Wind
 Shadow Force
-Pluck
+Incinerate
 U-turn
 Payback
 Judgment
-Bug Bite
+Struggle Bug
 Hone Claws
 Guard Split
 Power Split
