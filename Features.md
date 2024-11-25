@@ -66,23 +66,45 @@
 # (MAX) Battle Mechanics
 
 * Rock types receive a 50% Sp.Def boost during sandstorm
-* Electric types are immune to paralysis
+* Ice types receive a 50% Def boost during hail
+* Electric types cannot be paralyzed
 * Grass types are immune to powder/spore moves
+* Poison types bypass the accuracy check when using Toxic
+* Ghost types are not affected by trapping moves and can always escape from battle
+* Status moves used by an attacker with Prankster cannot hit Dark types
 * Certain vanilla bugs have been fixed
 
 # (MAX) Ability Changes
 
 ## Existing Abilities
 
-* TBD
+* Stench has a 10% flinch chance
+* Oblivious prevents Taunt
+* Oblivious/Own Tempo/Inner Focus prevents Intimidate
+* Natural Cure heals status conditions when the battle ends
+* Lightningrod boosts Sp.Atk instead of taking damage
+* Illuminate prevents accuracy being lowered
+* Sand Stream/Snow Warning prevent damage from their corresponding weather
+* Illuminate/Keen Eye ignore evasion changes
 
 ## Ability Limitations
 
-* TBD
+* Storm Drain/Lightningrod don't redirect moves
+* Download doesn't take stat boosts into account
+* Download may not activate if affected by Intimidate first
 
 ### Excluded Abilities
 
-* TBD
+* Item-based abilities
+* Overpowered abilities (Poison Heal/Magic Guard)
+* Negative abilities (Normalize/Stall/Slow Start)
+* Ability ignoring (Mold Breaker)
+* Anticipation/Forewarn
+* Sheer Force
+* Healer/Friend Guard/Telepathy
+* Heavy/Light Metal
+* Regenerator
+* Illusion/Imposter
 
 # (MAX) Complete Ability List
 
