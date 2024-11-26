@@ -72,13 +72,14 @@
 * Poison types bypass the accuracy check when using Toxic
 * Ghost types are not affected by trapping moves and can always escape from battle
 * Status moves used by an attacker with Prankster cannot hit Dark types
+* Increase damage dealt from moves against both double battle opponents to 75% instead of 50%
 * Certain vanilla bugs have been fixed
 
 # (MAX) Ability Changes
 
 ## Existing Abilities
 
-* Stench has a 10% flinch chance
+* Stench has a 10% flinch chance when damaging an opponent
 * Oblivious prevents Taunt
 * Oblivious/Own Tempo/Inner Focus prevents Intimidate
 * Natural Cure heals status conditions when the battle ends
