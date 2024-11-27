@@ -93,6 +93,7 @@
 * Storm Drain/Lightningrod don't redirect moves
 * Download doesn't take stat boosts into account
 * Download may not activate if affected by Intimidate first
+* No Guard **does not** affect OHKO moves
 
 ### Excluded Abilities
 
