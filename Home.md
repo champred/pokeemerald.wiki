@@ -1,6 +1,10 @@
 # ironMON Expansions
 
+These are meant to be played with the [ironMON](http://ironmon.gg) challenge using the [tracker](https://github.com/besteon/Ironmon-Tracker), and bundled randomizer. **They're not compatible with any other hacks or patches!**
+
 ## Moveset Expansion
+
+This is a hack focused on maintaining the mechanics of the Generation III games, while adding more variety to the moves that can be used in battle.
 
 [FireRed Release](https://github.com/champred/pokeemerald/releases/tag/fr-me-v2)
 
@@ -8,13 +12,11 @@
 
 ## Move/Ability Expansion (MAX)
 
+This hack builds on top of the Moveset Expansion by adding additional abilities, and updating many battle mechanics to match the newer generations.
+
 [Emerald Release](https://github.com/champred/pokeemerald/releases/tag/em-max-v1)
 
 FireRed Release: TBD
-
-This is a ROM hack focused on maintaining the feel of the original Generation III games, while adding more variety to the moves that can be used in battle. This is meant to be played with the [ironMON](http://ironmon.gg) challenge using the [tracker](https://github.com/besteon/Ironmon-Tracker) extension, but it is not a requirement.
-
-**It is not compatible with any other hacks or patches!**
 
 * [Installation](setup)
 * [Features](features)
