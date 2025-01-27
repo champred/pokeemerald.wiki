@@ -27,6 +27,7 @@
 * Daisy's massage after getting town map maxes friendship
 * Some hidden items sparkle (Mt. Moon, Underground Path, Cycling Road, Routes 20/21)
 * Vermillion Gym trashcans are less random (first one is top left)
+* **(MAX)** Move relearner can be accessed on Cinnabar after defeating Blaine by talking to the old man next to the Pokecenter
 
 # Move Changes
 
@@ -87,6 +88,7 @@
 * Illuminate prevents accuracy being lowered
 * Sand Stream/Snow Warning prevent damage from their corresponding weather
 * Illuminate/Keen Eye ignore evasion changes
+* Rock Head protects against crashing damage (FireRed only)
 
 ## Ability Limitations
 
@@ -107,6 +109,39 @@
 * Heavy/Light Metal
 * Regenerator
 * Illusion/Imposter
+
+# MAX.Dex Features
+
+The MAX.Dex variant for FireRed offers the option to include Pokemon from generation 4 or generations 4&5.
+
+## Evolution Changes
+
+Evolutions that would normally be impossible have been changed to the following methods:
+
+* Eevee can use the Moss/Ice Rocks in Viridian Forest (above the big tree in front of the entrance)
+* Electabuzz/Magneton use thunder stone
+* Magmar uses fire stone
+* Rhydon/Nosepass use hard stone
+* Onix/Scyther can be given metal coat
+* Seadra can be given dragon scale
+* Porygon can be given upgrade
+* Slowpoke/Poliwhirl can be given king's rock
+* Clamperl can be given deep sea tooth/scale
+* Shiny/dawn stone corresponds to sun stone
+* Dusk stone corresponds to moon stone
+* Happiny/Bonsly/Mime Jr. use friendship
+
+### Evolution NPC
+
+The NPC girl in the Viridian City house next to the gym can perform other special evolutions. This includes Aipom, Dusclops, Gligar, Lickitung, Piloswine, Porygon2, Sneasel, Tangela, and Yanma. After reaching level 10 with any of these Pokemon, you can talk to her to initiate the process. Since these evolutions are done outside of the randomizer they are actually treated as fully evolved. For example, both Yanma and Yanmega can appear after level 30. Consequently they also don't have evolution data in the tracker, so you can use [this site](https://www.stealmylyrics.com/kaizo/evo/?gen=5) to get an idea of what to expect.
+
+## Forme Changes
+
+Cosmetic formes (like Gastrodon or Sawsbuck) will appear randomly for opponents. The player will only ever have the base forme. Wormadam/Burmy formes will change based on the battle terrain type, but only for enemies. Rotom formes can be used by the player and are based on the personality value. Due to limitations only the heat, frost, and mow formes are available.
+
+## Unavailable Pokemon
+
+The following legendary Pokemon have not been included due to balance and other various reasons: Uxie, Mesprit, Azelf, Regigigas, Tornadus, Thundurus, Landorus, Kyurem, Phione, Shaymin, Arceus, Meloetta, and Genesect.
 
 # (MAX) Complete Ability List
 
@@ -159,6 +194,9 @@ Sand Force
 Victory Star
 Download
 Storm Drain
+Anger Point (FireRed only, 2 stage boost)
+Aftermath (FireRed only, 50% chance)
+Moxie (FireRed only, 50% chance)
 ```
 
 # Complete Moves List
