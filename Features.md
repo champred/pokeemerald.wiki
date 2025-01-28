@@ -26,8 +26,10 @@
 * Faster Pokemon Center healing
 * Daisy's massage after getting town map maxes friendship
 * Some hidden items sparkle (Mt. Moon, Underground Path, Cycling Road, Routes 20/21)
+* **(MAX)** Step items outside Mt. Moon will spawn automatically
 * Vermillion Gym trashcans are less random (first one is top left)
-* **(MAX)** Move relearner can be accessed on Cinnabar after defeating Blaine by talking to the old man next to the Pokecenter
+* **(MAX)** Move relearner can be accessed on Cinnabar after defeating Blaine (old man next to the Pokecenter)
+* **(MAX)** Name rater can be accessed from the house in Viridian City next to the gym
 
 # Move Changes
 
