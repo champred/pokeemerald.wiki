@@ -116,6 +116,10 @@
 
 The MAX.Dex variant for FireRed offers the option to include Pokemon from generation 4 or generations 4&5.
 
+Some Pokemon have updated BSTs like Staraptor (485), Cherrim (519), and Audino (545).
+
+The growth rates for newly added Pokemon have already been set to fluctuating, meaning that the game will not work properly on standard difficulty where growth rates are left unchanged.
+
 ## Evolution Changes
 
 Evolutions that would normally be impossible have been changed to the following methods:
