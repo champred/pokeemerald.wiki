@@ -8,16 +8,28 @@ If you see this message when trying to patch it means you are not using the corr
 
 ![image](https://github.com/champred/pokeemerald/assets/46391895/df691326-0052-4da4-bbcb-8e35b27ae241)
 
-This means you are missing the necessary files for the extension. Please be sure to completely extract and enable the extension. If only the categories are wrong you may have accidentally randomized them (unless you wanted to).
+This means you are missing the necessary files for the extension. Please be sure to completely extract and enable the extension. If only the Pokemon icons are missing make sure you're using either the default, Mystery Dungeon, Stadium, or updated icon set.
 
 **Why does the randomizer fail?**
 
 ![image](https://github.com/champred/pokeemerald/assets/46391895/729f1616-9327-4bc6-be96-e5dae0287504)
 
-This happens if you are not using the correct randomizer. Please use the one that is provided with the extension (this should be automatically configured for you).
+This can happen due to several reasons:
+
+1. You're not using the randomizer that comes with the download.
+2. The randomizer settings being used are not supported.
+3. You didn't load the unrandomized ROM beforehand.
+
+Please be sure to follow the release instructions closely to avoid these issues.
 
 **How to increase friendship?**
 
 ![image](https://github.com/champred/pokeemerald/assets/46391895/9a18a09b-2355-4fe5-b32c-855c1d9854c8)
 
-The tracker may not properly display friendship progress, but you can speak to Daisy in the rival's house after obtaining the townmap to have her give your Pokemon a massage to maximum friendship. To prevent abuse you will need to walk 5000 steps before giving another Pokemon a massage.
+In FireRed you can speak to Daisy in the rival's house after obtaining the townmap to have her give your Pokemon a massage to maximum friendship. To prevent abuse you will need to walk 5000 steps before giving another Pokemon a massage.
+
+In Emerald you simply gain friendship from running at a much faster rate than normal.
+
+**Where is the item in the lab?** (or next to the briefcase)
+
+This is purposefully left out to incentivize starting runs by talking to mom (which is one of the original rules). You can do so by making a savestate before your character spawns in the room/truck.
