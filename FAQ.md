@@ -33,3 +33,9 @@ In Emerald you simply gain friendship from running at a much faster rate than no
 **Where is the item in the lab?** (or next to the briefcase)
 
 This is purposefully left out to incentivize starting runs by talking to mom (which is one of the original rules). You can do so by making a savestate before your character spawns in the room/truck.
+
+**What are these error messages in the Lua console?**
+
+![image](https://github.com/user-attachments/assets/074978bd-ba6b-46d6-a65b-09d6926ae27d)
+
+This is a known issue which may happen during the first rival battle. There is no known solution at the moment.
