@@ -10,6 +10,8 @@ If you see this message when trying to patch it means you are not using the corr
 
 This means you are missing the necessary files for the extension. Please be sure to completely extract and enable the extension. If only the Pokemon icons are missing make sure you're using either the default, Mystery Dungeon, Stadium, or updated icon set.
 
+Certain moves that are dynamic (like Final Gambit and Wring Out/Crush Grip) may show as having 1 power, but this is simply due to tracker limitations.
+
 **Why does the randomizer fail?**
 
 ![image](https://github.com/champred/pokeemerald/assets/46391895/729f1616-9327-4bc6-be96-e5dae0287504)
