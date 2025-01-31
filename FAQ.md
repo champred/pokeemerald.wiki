@@ -40,4 +40,4 @@ This is purposefully left out to incentivize starting runs by talking to mom (wh
 
 ![image](https://github.com/user-attachments/assets/074978bd-ba6b-46d6-a65b-09d6926ae27d)
 
-This is a known issue which may happen during the first rival battle. There is no known solution at the moment.
+This is a known issue with tracker version 9.0.0 which may happen during the first rival battle. If you wish to avoid this you can downgrade to version 8.9.0 of the tracker.
