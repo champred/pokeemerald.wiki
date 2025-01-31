@@ -2,6 +2,10 @@
 
 These are meant to be played with the [ironMON](http://ironmon.gg) challenge using the [tracker](https://github.com/besteon/Ironmon-Tracker), and bundled randomizer. **They're not compatible with any other hacks or patches!**
 
+### [Installation](setup)
+### [Features](features)
+### [Troubleshooting](faq)
+
 ## Moveset Expansion
 
 This is a hack focused on maintaining the mechanics of the Generation III games, while adding more variety to the moves that can be used in battle.
@@ -16,11 +20,7 @@ This hack builds on top of the Moveset Expansion by adding additional abilities,
 
 [Emerald Release](https://github.com/champred/pokeemerald/releases/tag/em-max-v1)
 
-FireRed Release: TBD
-
-* [Installation](setup)
-* [Features](features)
-* [Troubleshooting](faq)
+[FireRed Release](https://github.com/champred/pokeemerald/releases/tag/fr-max-v1)
 
 # Physical/Special Split Patch
 
