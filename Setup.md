@@ -13,4 +13,4 @@
 
 ![image](https://github.com/user-attachments/assets/88a2bfaf-8f17-42e5-8041-14a6bd218053)
 
-7. **Important note for MAX.Dex (FireRed)**: you must first load the _unrandomized_ ROM before attempting to randomize, as this will copy over the necessary file. Alternatively you can do this manually by copying the `custom_offsets.ini` from the version you're playing to the same folder as `upr.jar`.
+7. **Important note for MAX.Dex (FireRed)**: you must first load the _unrandomized_ ROM before attempting to randomize, as this will copy over the necessary file. Alternatively you can do this manually by copying the `custom_offsets.ini` from the version you're playing to the same folder as `upr.jar`. It is _very_ important that the JAR is left where it comes, as the extension depends on it being in that location.
