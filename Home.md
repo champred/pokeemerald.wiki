@@ -22,6 +22,12 @@ This hack builds on top of the Moveset Expansion by adding additional abilities,
 
 [FireRed Release](https://github.com/champred/pokeemerald/releases/tag/fr-max-v1)
 
+## Hall of Fame
+
+[Submit a Win](https://docs.google.com/forms/d/e/1FAIpQLSfdYxbbkVtF_MpVYMxYDkD8EKM2YX5SoaDxS4KtEyFTM20DXQ/viewform?usp=header)
+
+[Recorded Wins](https://docs.google.com/spreadsheets/d/e/2PACX-1vSFgkLuikxxd2_DbAnq_nt1RLZeaD1m2oG2872HC9yi764Flka_0G-ySvM2DpDqyhs9P5JLC_-Qk93i/pubhtml?gid=1101673362&single=true)
+
 # Physical/Special Split Patch
 
 [FireRed and Emerald Release](https://github.com/champred/pokeemerald/releases/tag/split-v2)
